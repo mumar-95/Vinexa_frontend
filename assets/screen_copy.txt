@@ -1,0 +1,143 @@
+=== SCREEN 1 ===
+SCREEN 01 OF 16 • PATIENT KIOSK JOURNEY
+Welcome & Language Selection
+FR-001 • FR-006
+Entry & Accessibility Shell
+Key Capabilities: Displays the friendly animated AI Health Assistant avatar on a ﬁxed kiosk screen, launch language selector (English, Telugu, Hindi, Tamil, Kannada), font-size &
+audio accessibility toggles, site/kiosk identiﬁer, and clear care-navigation boundaries.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 2 ===
+SCREEN 02 OF 16 • PATIENT KIOSK JOURNEY
+Privacy Notice & Explicit Patient Consent
+FR-003 • FR-046
+DPDP Act 2023 Consent Gate
+Key Capabilities: Enforces a mandatory, non-bypassable consent gate covering DPDP Act 2023 data minimization, encrypted storage, RMP review scope, and explicit
+authorization for clinical rash photography prior to enabling the kiosk camera.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 3 ===
+SCREEN 03 OF 16 • PATIENT KIOSK JOURNEY
+Voice Symptom Intake & Transcript Conﬁrmation
+FR-004 • FR-005 • FR-007–FR-011
+Multilingual Speech & Structured History
+Key Capabilities: Provides voice capture with visible active/standby recording state, editable live transcript conﬁrmation, and structured symptom extraction where Conﬁrmed,
+Unknown, and Denied states remain strictly separated without silent guessing.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 4 ===
+SCREEN 04 OF 16 • PATIENT KIOSK JOURNEY
+Rash Camera Capture & Preview
+FR-045 • FR-046 • FR-050
+Visual Assessment Capture
+Key Capabilities: Activates the kiosk camera only during this step with guided framing brackets, real-time lighting/focus quality validation, retake/conﬁrm controls (no image
+stored before conﬁrmation), and automatic session wipe on exit.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 5 ===
+SCREEN 05 OF 16 • PATIENT KIOSK JOURNEY
+Safety Triage & Permitted Point-of-Care Blood & Vitals Test Plan
+FR-012–FR-015 • FR-048
+Deterministic Rules & Test Eligibility
+Key Capabilities: Executes clinician-approved warning-sign triage rules before unlocking routine testing, displaying only permitted, calibrated tests: Hemoglobin (Hb), Lipid
+Proﬁle, HbA1c, Random Blood Sugar (RBS), Blood Pressure, SpO2, and Temperature.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 6 ===
+SCREEN 06 OF 16 • PATIENT KIOSK JOURNEY
+Guided Point-of-Care Blood & Vitals Execution & Result Validation
+FR-020 • FR-021 • FR-022 • FR-024
+Device Ingestion & Provenance
+Key Capabilities: Guides the patient through ﬁnger-prick POC cartridge insertion and vitals capture while validating units, timestamps, device IDs, and reference ranges for Hb,
+Lipid Proﬁle, HbA1c, RBS, BP, SpO2, and Temperature.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 7 ===
+SCREEN 07 OF 16 • PATIENT KIOSK JOURNEY
+Patient Health Summary Report & Next Steps
+FR-026–FR-032 • FR-049
+Evidence-Grounded Clinical Synthesis
+Key Capabilities: Four-quadrant report strictly separating (1) Patient-Reported Facts, (2) Direct Measured Device Findings, (3) AI Interpretation with conﬁrmed rash photo (clearly
+labelled as non-diagnostic), and (4) Clinician-Led Next Steps with print and QR download options.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 8 ===
+SCREEN 08 OF 16 • PATIENT KIOSK JOURNEY
+Session Closure & Thank You / Visit Again
+FR-002 • FR-046 • SEC-06
+Cross-Session Isolation & Kiosk Wipe
+Key Capabilities: Conﬁrms completion of the health check, veriﬁes permanent deletion of temporary transcripts, rash images, and local caches from the kiosk terminal for cross-
+patient privacy, and resets cleanly to the home screen.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 9 ===
+SCREEN 09 OF 16 • EXCEPTION & RESILIENCE HANDLING
+Unusable Photo & Device Oﬄine / Manual Entry Fallback
+FR-023 • FR-042 • FR-050
+Safe Abstention & Labelled Manual Capture
+Key Capabilities: Handles blurry or poorly lit rash images by allowing retake or continuing without assigning any invented condition category, and provides authorized operator
+manual entry (explicitly labelled as manual) or test deferral when a POC analyzer is oﬄine.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 10 ===
+SCREEN 10 OF 16 • CLINICIAN WORKSPACE
+Clinician Portal — Full Blood Panel & Photo Adjudication
+FR-033–FR-037 • FR-049
+Authenticated RMP Review & Referral
+Key Capabilities: Authenticated RMP review queue displaying urgency priority, full POC blood panel (Hb, Lipid Proﬁle, HbA1c, RBS) and vitals, side-by-side original rash photo vs.
+AI assessment, and auditable clinician decision, prescription, and referral sign-off.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 11 ===
+SCREEN 11 OF 16 • ADMINISTRATION & SECURITY
+Admin, Operations & Security Audit Dashboard
+FR-038–FR-044 • SEC-01–07 • OPS-01–05
+Fleet Telemetry, Backups & Immutable Audit
+Key Capabilities: Real-time Health ATM hardware readiness across all 7 diagnostic modules, p95 service latency monitoring, backup/restore drill veriﬁcation, and a
+cryptographically chained read-only audit trail of consent, device ingestion, and clinical actions.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 12 ===
+SCREEN 12 OF 16 • DOCTOR LOGIN & RMP FLOW (1 OF 5)
+RMP Login & OIDC Authentication
+FR-033 • FR-038 • SEC-03
+SSO, Medical Council ID & 2FA
+Key Capabilities: Provides federated OIDC Single Sign-On and Medical Council registration veriﬁcation for Registered Medical Practitioners, enforcing two-factor authentication,
+role-based access control, and audit logging of all authentication attempts.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 13 ===
+SCREEN 13 OF 16 • DOCTOR LOGIN & RMP FLOW (2 OF 5)
+RMP Case Triage & Priority Review Queue
+FR-034 • FR-037
+Urgency Filtering & Case Routing
+Key Capabilities: Organizes patient kiosk sessions by urgency level, wait time, complaint summary, point-of-care blood ﬂags, and vitals so clinicians can ﬁlter escalated,
+pending, or referred cases and open the full case workspace.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 14 ===
+SCREEN 14 OF 16 • DOCTOR LOGIN & RMP FLOW (3 OF 5)
+Source History, Transcript Provenance & Validated Lab Findings
+FR-035 • FR-011 • FR-020
+Raw Payload & Transcript Traceability
+Key Capabilities: Exposes verbatim speech-to-text transcripts and audio turn timestamps, structured symptom history status tags (Conﬁrmed, Denied, Unknown), and side-by-
+side raw instrument outputs vs. normalized lab & vital values.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 15 ===
+SCREEN 15 OF 16 • DOCTOR LOGIN & RMP FLOW (4 OF 5)
+Rash Photo Side-by-Side Comparison & AI Visual Adjudication
+FR-049 • SAFE-10
+Visual Feature Veriﬁcation & Override
+Key Capabilities: Displays the unaltered high-resolution kiosk rash photo with zoom/pan/contrast inspection tools alongside the AI visual feature breakdown,
+conﬁdence/uncertainty score, and explicit clinician controls to agree, correct/override, or mark the image unusable.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
+
+=== SCREEN 16 ===
+SCREEN 16 OF 16 • DOCTOR LOGIN & RMP FLOW (5 OF 5)
+Clinical Decision, Prescription, Referral & Final Sign-Off
+FR-036 • FR-037 • FR-039
+RMP Authored Care Plan & Issuance
+Key Capabilities: Keeps clinician clinical notes, e-prescription items, specialist referral selection, and case disposition separate from AI suggestions while preserving a locked AI
+reference view and cryptographically signing the ﬁnal report.
+VINEXA™ AI Healthcare Intelligence Platform • Complete 16-Screen UI Speciﬁcation Page 1 of 1
